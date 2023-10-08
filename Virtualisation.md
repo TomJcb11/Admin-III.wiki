@@ -87,7 +87,7 @@ Note : Si l'installation s'est déroulée correctement, une page contenant l'url
   </li>
 </ul>
 
-## Installation des machines CentOS 
+## Installation des machines clients
 
 1. Rendez-vous sur l'url du panneau d'administration de l'hyperviseur
 Note : la version 8 de VMWare EXSi est utilisée
