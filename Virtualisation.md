@@ -314,7 +314,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/9a020af1-ed5e-4abb-8c2d-92079fff80bc">
 </details>
@@ -324,7 +324,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0f2ee232-35ce-442b-881c-bfd263fa6d94">
 </details>
@@ -334,7 +334,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/460c616f-6eab-4316-8358-f8feb2006fde">
 </details>
@@ -344,7 +344,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8ed1134d-5e06-4bd4-bcad-db2812d33ef5">
 </details>
@@ -354,7 +354,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7d48981d-86c6-4db0-905a-5c8c48ea0025">
 </details>
@@ -364,7 +364,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/89736a63-72c1-4a19-9a8a-e9cbb928fdce">
 </details>
@@ -374,7 +374,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0e3a2430-deb7-40b0-9b8a-f4b04dd97950">
 </details>
@@ -384,7 +384,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/086b64e1-55f6-489f-a0b1-f02bc5b9b02d">
 </details>
@@ -394,7 +394,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/a4a90a75-554c-412b-8e7a-272f7b788417">
 </details>
@@ -404,7 +404,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/150b5688-91a2-4c53-b2df-3824530cd7f6">
 </details>
@@ -415,7 +415,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/2cc43e4f-87ef-4bbc-bf44-4f97e311a981">
 </details>
@@ -426,7 +426,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/92bab1c3-81bc-4d4c-8085-fe284f1fa750">
 </details>
@@ -437,7 +437,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/34a05e3f-ea32-46df-8ee8-78ee0832a18d">
 </details>
@@ -447,7 +447,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/c8992b3c-4312-4dc1-ac1c-c56fa509dff0">
 </details>
@@ -458,7 +458,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/1bfa2481-5c78-4db1-a3d0-6589226995f3">
 </details>
@@ -469,7 +469,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/55318e58-310a-4c47-846d-42643105aed8">
 </details>
@@ -479,7 +479,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7e634ff0-2a10-48d0-b767-b93faebcf49c">
 </details>
@@ -490,7 +490,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/ec60ba01-d875-4daa-b2c1-3baf89d37720">
 </details>
@@ -501,7 +501,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/b2f6a160-11d2-4050-80d5-fd289b7738ae">
 </details>
@@ -511,7 +511,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/41567f02-ef2f-42de-870e-9e147a6fedf2">
 </details>
@@ -521,7 +521,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/181f82a1-0f3f-4f42-94a1-60d4e8f27930">
 </details>
@@ -533,7 +533,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/407ab0ae-e0d8-4de5-8328-6c3898f15c82">
 </details>
@@ -543,7 +543,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/9e55ee11-69d0-47be-b296-0b33bbb1aecd">
 </details>
@@ -554,7 +554,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/594f5f99-d667-44ab-8287-deab873613f5">
 </details>
@@ -564,7 +564,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e87f9da1-ad85-4d27-a69b-b2dd977582ad">
 </details>
@@ -575,7 +575,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/fabcdef5-ba24-4990-8b42-a1c570800040">
 </details>
@@ -585,7 +585,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/38507e08-f242-4fc8-ba6e-15df910b8782">
 </details>
@@ -595,7 +595,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0f29d33f-ad3d-46b5-a659-3ea4c384a554">
 </details>
@@ -605,7 +605,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/2280120f-6844-441c-ac74-9123928aa188">
 </details>
@@ -615,7 +615,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/9f5e0d6c-8f75-4706-83cb-8c6b4da8bfd7">
 </details>
@@ -627,7 +627,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8b4bcab4-d44d-493d-8f2c-ca687c54823c">
 </details>
@@ -638,7 +638,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/ea3820bc-05ad-4c2c-916c-c9de8e77df16">
 </details>
@@ -649,7 +649,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e57eb131-e71c-4064-82d9-a48932377f6a">
 </details>
@@ -660,7 +660,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8dad83ec-8b54-46e9-befe-5531be96f5c9">
 </details>
@@ -671,7 +671,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/5c605bfc-170f-47d3-942e-b5530e67bf11">
 </details>
@@ -682,7 +682,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e5afc832-ee51-47ba-adf7-86a9b68ebef0">
 </details>
@@ -693,7 +693,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0013c00a-9ea4-46b7-9fc2-9d24184dfb99">
 </details>
@@ -703,7 +703,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/3cf3d7a0-59f1-429e-860a-a55d8ab675bb">
 </details>
@@ -714,7 +714,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/51f3f86f-b2c0-46bf-a432-1c6e86467ac3">
 </details>
@@ -725,7 +725,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/da8d6a86-29bd-4ea6-a9d4-aa64ef820d74">
 </details>
@@ -735,7 +735,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/f5bdbf59-8cf3-4114-9df5-96e7f2c4ca4d">
 </details>
@@ -745,7 +745,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/b893f052-2255-4b6f-b93c-99eea2321830">
 </details>
@@ -756,7 +756,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e1df12e3-a567-4fe8-9eaa-e9b59cf96cad">
 </details>
@@ -766,7 +766,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7c9e2adb-7063-4b8a-9f6d-e8ee226b9858">
 </details>
@@ -777,7 +777,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/768ef196-ee70-42a7-81f5-cd61c75c7d66">
 </details>
@@ -787,7 +787,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/4907b8c7-1713-40a8-ab1a-9cfc617ee20f">
 </details>
@@ -798,7 +798,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/24512cdc-c774-44b6-8ef9-408ad5547dde">
 </details>
@@ -808,7 +808,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8226bb8b-88ff-4867-a60a-5bea6952f921">
 </details>
@@ -818,7 +818,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/d63e55a1-1794-4cbd-9bea-ad664d6de380">
 </details>
@@ -829,7 +829,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/74b0341f-b984-42a8-a7f1-3ac7b021c9e4">
 </details>
@@ -840,7 +840,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/c545783e-d986-4e84-b9aa-86983029178e">
 </details>
@@ -851,7 +851,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/b05c9c7d-b731-484c-8d80-6ab0b4dd537c">
 </details>
@@ -861,7 +861,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7a969ccd-63e6-485c-8957-1722446ab49a">
 </details>
@@ -872,7 +872,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/67d3b553-95bb-42d6-94f8-cd590c010ca9">
 </details>
@@ -882,7 +882,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/d61bf43a-97a8-4da5-a9dc-a2d81a7d388c">
 </details>
@@ -892,7 +892,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/327d4563-4674-4fc0-b793-e66aeafaf26c">
 </details>
@@ -902,7 +902,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0fb9a190-d6e5-4131-abe5-5b99cd604241">
 </details>
@@ -912,7 +912,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/ae151c98-c437-4658-a867-f07bc54d7953">
 </details>
@@ -922,7 +922,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/192cc6f8-89e3-4b24-852c-de98f336dac5">
 </details>
@@ -932,7 +932,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/6cadc3cc-cc5d-456a-89ce-ffff36d33dce">
 </details>
