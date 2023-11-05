@@ -272,7 +272,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>Cliquer sur "Configure Management Network"</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0db878b1-36e9-46c7-8136-96940d7843c8">
 </details>
@@ -282,7 +282,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement IP</strong></summary>
+<summary><strong>Gestion des interfaces réseaux et de la configuration réseau</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/4cdefee1-739c-495e-aa4a-766a9265219a">
 </details>
@@ -293,7 +293,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>Cliquer sur "IPV4 Configuration"</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/cb919d76-d79c-4e3d-90dd-ffbb39d9c19c">
 </details>
@@ -304,7 +304,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Changement subnet</strong></summary>
+<summary><strong>Appuyer sur "escape" pour quitter et "enter" pour accepter les changements</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/f9aaac00-9b13-434d-935d-643dd60162f9">
 </details>
