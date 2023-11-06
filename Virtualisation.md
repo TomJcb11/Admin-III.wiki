@@ -464,9 +464,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Maintenant, il faut choisir le type de système d'exploitation qui sera installé de même que son nom et sa compatibilité avec d'autres versions de ESXI.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Type de système sur la machine virtuelle</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7e634ff0-2a10-48d0-b767-b93faebcf49c">
 </details>
@@ -475,9 +476,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Juste après, il faut choisir où seront placés les fichiers de la machine virtuelle. Ceux-ci seront mis sur le disque partionné créé aux étapes précédentes.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Emplacements des fichiers de la machine virtuelle</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/ec60ba01-d875-4daa-b2c1-3baf89d37720">
 </details>
@@ -486,9 +488,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>L'avant dernière étape consiste à configurer les composants physiques émulés de la machine virtuelle comme le nombre de processeurs, la quantité de RAM...et surtout placer le fichier "iso" qui contient le système à installer sur la machine virtuelle.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Configuration des composants physiques de la machine virtuelle</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/b2f6a160-11d2-4050-80d5-fd289b7738ae">
 </details>
@@ -498,7 +501,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Choix du fichier "iso"</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/41567f02-ef2f-42de-870e-9e147a6fedf2">
 </details>
