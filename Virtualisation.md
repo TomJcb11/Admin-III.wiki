@@ -270,9 +270,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 # Labo 2 : ESXI et vCenter
 
 <ul>
-  <li>
+<p>Tout d'abord, il faut se rendre dans les paramètres du serveur ESXI en appuyant sur "F2", puis en entrant les bons nom d'utilisateurs et mot de passe pour arriver sur cette interface</p>
+ <li>
 <details close>
-<summary><strong>Cliquer sur "Configure Management Network"</strong></summary>
+<summary><strong>Paramètres généraux</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0db878b1-36e9-46c7-8136-96940d7843c8">
 </details>
@@ -280,6 +281,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Ensuite, il faut aller dans "Configure Management Network" afin de pouvoir changer la configuration réseau du serveur</p>
   <li>
 <details close>
 <summary><strong>Gestion des interfaces réseaux et de la configuration réseau</strong></summary>
@@ -291,9 +293,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Une fois, dans l'interface de configuration réseau, il faut aller dans "IPV4 Configuation" afin de mettre le serveur ESXI dans le bon VLAN</p>
   <li>
 <details close>
-<summary><strong>Cliquer sur "IPV4 Configuration"</strong></summary>
+<summary><strong>Interface</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/cb919d76-d79c-4e3d-90dd-ffbb39d9c19c">
 </details>
@@ -302,9 +305,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Ensuite, il faut sauvegarder les paramètres et redémarrer si nécessaire</p>
   <li>
 <details close>
-<summary><strong>Appuyer sur "escape" pour quitter et "enter" pour accepter les changements</strong></summary>
+<summary><strong>Sauvegarde des paramètres</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/f9aaac00-9b13-434d-935d-643dd60162f9">
 </details>
@@ -312,9 +316,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Attention, il est également important de changer le mot de passe administrateur. Pour le changer, il suffit de choisir "Configure Password" dans l'interface des paramètres</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Changement du mot de passe administrateur</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/9a020af1-ed5e-4abb-8c2d-92079fff80bc">
 </details>
@@ -322,9 +327,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Une vois démarré et après s'être connecté, il faut aller dans "Mise en réseau" depuis l'interface principale, puis dans "Groupe de ports", sélectionner "VMs" et mettre l'ID correspondant/choisi.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Changement de l'ID VLAN</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0f2ee232-35ce-442b-881c-bfd263fa6d94">
 </details>
