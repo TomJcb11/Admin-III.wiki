@@ -381,20 +381,12 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
   </li>
 </ul>
 
-<ul>
-  <li>
-<details close>
-<summary><strong>**</strong></summary>
-<br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/a4a90a75-554c-412b-8e7a-272f7b788417">
-</details>
-  </li>
-</ul>
 
 <ul>
+<p>Toujours dans le même but d'accèder au stockage (distant), il faut encore configurer l'adaptateur de ce stockage avec le protocole iSCSI. Pour réaliser cela, il faut aller dans "Stokage" depuis l'interface principale, puis dans "Adaptateurs" et enfin, sélectionner l'adaptateur "vmhba64"</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Configuration de l'adaptateur de stockage</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/150b5688-91a2-4c53-b2df-3824530cd7f6">
 </details>
@@ -405,7 +397,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Configuration de l'adaptateur de stockage</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/2cc43e4f-87ef-4bbc-bf44-4f97e311a981">
 </details>
