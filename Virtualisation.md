@@ -683,9 +683,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Ici, c'est un système qui a besoin de plusieurs rôles comme serveur DNS , DHCP et Active Directory. Il faut aller dans l'application "Server Manager" qui s'ouvre automatiquement au démarrage du système. Aller dans "Manage" puis "Add Roles and Features".</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Début du processus d'ajout de rôles</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e5afc832-ee51-47ba-adf7-86a9b68ebef0">
 </details>
@@ -694,9 +695,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Choisir le type d'installation "Role-based or feature-based installation".</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Type d'installation</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0013c00a-9ea4-46b7-9fc2-9d24184dfb99">
 </details>
@@ -704,9 +706,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Choisir le serveur où seront installés les rôles énoncés précédemment. Ici c'est le nom et l'ip du serveur local.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Choix du serveur où les rôles seront installés</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/3cf3d7a0-59f1-429e-860a-a55d8ab675bb">
 </details>
@@ -715,9 +718,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>L'étape la plus importante est maintenant. Il faut sélectionner "DNS Server", "DHCP Server" et "Active Directory Domain Services" qui sont les rôles énoncés précédemment.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Choix des rôles</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/51f3f86f-b2c0-46bf-a432-1c6e86467ac3">
 </details>
