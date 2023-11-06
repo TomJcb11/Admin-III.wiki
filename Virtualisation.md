@@ -369,15 +369,6 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
   </li>
 </ul>
 
-<ul>
-  <li>
-<details close>
-<summary><strong>**</strong></summary>
-<br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/89736a63-72c1-4a19-9a8a-e9cbb928fdce">
-</details>
-  </li>
-</ul>
 
 <ul>
   <li>
