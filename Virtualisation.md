@@ -774,7 +774,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Confirmation des rôles du serveur</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7c9e2adb-7063-4b8a-9f6d-e8ee226b9858">
 </details>
@@ -785,7 +785,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Installation des rôles</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/768ef196-ee70-42a7-81f5-cd61c75c7d66">
 </details>
@@ -795,7 +795,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Installation des rôles</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/4907b8c7-1713-40a8-ab1a-9cfc617ee20f">
 </details>
