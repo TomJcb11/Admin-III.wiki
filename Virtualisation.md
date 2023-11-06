@@ -441,9 +441,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>La dernière étape est la vérification de toutes les valeurs choisies durant les étapes précédentes. Il suffit de cliquer sur "Terminer" pour créer la nouvelle banque de données.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Validation de la nouvelle banque de données</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/1bfa2481-5c78-4db1-a3d0-6589226995f3">
 </details>
@@ -452,9 +453,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Il est maintenant temps de créer la première machine virtuelle. Pour faire cela, il suffit de se rendre dans l'interface principale, puis aller dans "Machines Virtuelles" et sélectionner "Créer/enregistrer une machine virtuelle.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong></strong>Création d'une machine virtuelle</summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/55318e58-310a-4c47-846d-42643105aed8">
 </details>
