@@ -851,7 +851,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Chemins d'accès</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/c545783e-d986-4e84-b9aa-86983029178e">
 </details>
@@ -862,7 +862,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Revue des options choisies</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/b05c9c7d-b731-484c-8d80-6ab0b4dd537c">
 </details>
@@ -883,7 +883,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Chemins d'accès</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/67d3b553-95bb-42d6-94f8-cd590c010ca9">
 </details>
@@ -893,7 +893,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>Revue des options choisies</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/d61bf43a-97a8-4da5-a9dc-a2d81a7d388c">
 </details>
