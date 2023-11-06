@@ -406,9 +406,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Une fois toute la configuration réseau faite, il faut mettre en place le répertoire virtuelle où sera sauvegarder les fichiers de configurations des VMs en créant une banque de données. A partir de l'interface principale, il faut aller dans "Stockage", puis "Banque de données" et créer une nouvelle banque</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Première étape de la création de la banque de données</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/92bab1c3-81bc-4d4c-8085-fe284f1fa750">
 </details>
@@ -417,9 +418,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Ensuite, il vous est demandé de nommer la nouvelle banque de données et de la lier à un disque physique.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Sélection du disque "physique"</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/34a05e3f-ea32-46df-8ee8-78ee0832a18d">
 </details>
@@ -427,9 +429,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>La troisième étape consiste à choisir le partionnement de l'espace de stockage. Ici, les valeurs par défaut sont laissées.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Partionnement de l'espace physique</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/c8992b3c-4312-4dc1-ac1c-c56fa509dff0">
 </details>
