@@ -872,28 +872,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
-<br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7a969ccd-63e6-485c-8957-1722446ab49a">
-</details>
-  </li>
-</ul>
-
-
-<ul>
-  <li>
-<details close>
-<summary><strong>**</strong></summary>
-<br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/67d3b553-95bb-42d6-94f8-cd590c010ca9">
-</details>
-  </li>
-</ul>
-
-<ul>
-  <li>
-<details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Installation</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/d61bf43a-97a8-4da5-a9dc-a2d81a7d388c">
 </details>
@@ -904,7 +883,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>DHCP</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0fb9a190-d6e5-4131-abe5-5b99cd604241">
 </details>
@@ -914,7 +893,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>DHCP</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/ae151c98-c437-4658-a867-f07bc54d7953">
 </details>
@@ -924,7 +903,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>DHCP-DNS</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/192cc6f8-89e3-4b24-852c-de98f336dac5">
 </details>
@@ -934,7 +913,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>DHCP</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/6cadc3cc-cc5d-456a-89ce-ffff36d33dce">
 </details>
