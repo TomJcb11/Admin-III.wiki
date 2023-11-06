@@ -659,9 +659,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Après l'installation des pilotes, un redémarrage est nécessaire.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Fin de l'installation des pilotes</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8dad83ec-8b54-46e9-befe-5531be96f5c9">
 </details>
@@ -670,9 +671,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Après le démarrage et la connexion au système, il faut aller configurer le réseau sur le système. Pour cela, il faut aller dans "Panneau de configuration", puis "Réseau et Internet", puis "Centre réseau et partage", puis "Modifier les paramètres de la carte". Normalement il existe qu'un seul adaptateur sur le système. Il faut faire un click droit puis aller dans propriéré sur l'adaptateur. Une fois fait, il suffit d'aller dans "Internet Protocol Version 4" et choisir "Propriétés". Ici, vu que le DNS est lui-même, on peut mettre une IP de loopback.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Changement d'IP</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/5c605bfc-170f-47d3-942e-b5530e67bf11">
 </details>
