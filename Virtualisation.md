@@ -338,9 +338,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Pour pouvoir gèrer le serveur à partir du protocole SSH, celui-ci peut être activé dans l'interface globale, puis aller sur "hôte", "Gèrer", chercher dans les services "TSM-SSH" et lancer le service.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Activation du protocole SSH</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/460c616f-6eab-4316-8358-f8feb2006fde">
 </details>
@@ -348,9 +349,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Pour vérifier si le service est bien lancé, un test de connexion peut être effectué via une application comme "Putty".</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Teste de la connexion SSH</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8ed1134d-5e06-4bd4-bcad-db2812d33ef5">
 </details>
@@ -360,7 +362,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Connexion SSH effective</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/7d48981d-86c6-4db0-905a-5c8c48ea0025">
 </details>
