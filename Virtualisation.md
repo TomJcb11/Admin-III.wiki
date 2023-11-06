@@ -371,6 +371,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Afin de pouvoir accèder au SAN (Storage Area Network), il faut encore configurer la partie réseau liée au stockage correctement. Pour faire cela, il faut aller dans "Mise en réseau" -> NIC Kernel, puis configurer la connexion au SAN avec la bonne IP</p>
   <li>
 <details close>
 <summary><strong>**</strong></summary>
