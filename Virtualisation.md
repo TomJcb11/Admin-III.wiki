@@ -732,7 +732,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Choix des rôles</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/da8d6a86-29bd-4ea6-a9d4-aa64ef820d74">
 </details>
@@ -740,9 +740,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Maintenant, la confirmation de l'installation des rôles commence.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Début de configuration du rôle "Active Directory"</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/f5bdbf59-8cf3-4114-9df5-96e7f2c4ca4d">
 </details>
@@ -752,7 +753,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Début de configuration du rôle "DNS Server"</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/b893f052-2255-4b6f-b93c-99eea2321830">
 </details>
@@ -763,7 +764,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Début de configuration du rôle "DHCP Server"</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e1df12e3-a567-4fe8-9eaa-e9b59cf96cad">
 </details>
