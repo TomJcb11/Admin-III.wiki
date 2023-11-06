@@ -804,22 +804,12 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
-  <li>
-<details close>
-<summary><strong>**</strong></summary>
-<br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/24512cdc-c774-44b6-8ef9-408ad5547dde">
-</details>
-  </li>
-</ul>
-
-<ul>
 <p>Maintenant, le début de la configuration du rôle "Active Directory" commence. Il faut mettre le nom de domaine principal qui sera utilisé au sein de l'Active Directory.</p>
   <li>
 <details close>
 <summary><strong>Création de la fôret</strong></summary>
 <br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8226bb8b-88ff-4867-a60a-5bea6952f921">
+<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/24512cdc-c774-44b6-8ef9-408ad5547dde">
 </details>
   </li>
 </ul>
@@ -830,6 +820,17 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <details close>
 <summary><strong>DC</strong></summary>
 <br>
+<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8226bb8b-88ff-4867-a60a-5bea6952f921">
+</details>
+  </li>
+</ul>
+
+<ul>
+<p></p>
+  <li>
+<details close>
+<summary><strong>DNS</strong></summary>
+<br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/d63e55a1-1794-4cbd-9bea-ad664d6de380">
 </details>
   </li>
@@ -839,7 +840,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>DNS</strong></summary>
+<summary><strong>NetBIOS</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/74b0341f-b984-42a8-a7f1-3ac7b021c9e4">
 </details>
@@ -850,7 +851,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>NetBIOS</strong></summary>
+<summary><strong>**</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/c545783e-d986-4e84-b9aa-86983029178e">
 </details>
