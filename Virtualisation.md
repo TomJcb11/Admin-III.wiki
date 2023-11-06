@@ -545,9 +545,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Ensuite, il suffit de cliquer sur "Install now" pour commencer le processus d'installation du système.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Début de l'installation du système</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/594f5f99-d667-44ab-8287-deab873613f5">
 </details>
@@ -555,9 +556,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Après cela, une fenêtre qui contient les différents systèmes à installer s'ouvre. Ici, il faut choisir "Standard Evaluation (Destkop Experience)" afin d'avoir une interface graphique facilement administrable</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Choix du système</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e87f9da1-ad85-4d27-a69b-b2dd977582ad">
 </details>
@@ -576,9 +578,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Accepter la license microsoft sans la lire bien sûr. Qui lit ça ?</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>License microsoft</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/38507e08-f242-4fc8-ba6e-15df910b8782">
 </details>
@@ -586,9 +589,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>La prochaine étape consiste à choisir le type d'installation du système. Vu qu'aucun système n'a été installé précédemment, il faut choisir la première proposition.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Type d'installation</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0f29d33f-ad3d-46b5-a659-3ea4c384a554">
 </details>
