@@ -814,9 +814,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Maintenant, le début de la configuration du rôle "Active Directory" commence. Il faut mettre le nom de domaine principal qui sera utilisé au sein de l'Active Directory.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Création de la fôret</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8226bb8b-88ff-4867-a60a-5bea6952f921">
 </details>
@@ -824,9 +825,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p></p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>DC</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/d63e55a1-1794-4cbd-9bea-ad664d6de380">
 </details>
@@ -837,7 +839,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>DNS</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/74b0341f-b984-42a8-a7f1-3ac7b021c9e4">
 </details>
@@ -848,7 +850,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>NetBIOS</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/c545783e-d986-4e84-b9aa-86983029178e">
 </details>
@@ -880,7 +882,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Chemins d'accès</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/67d3b553-95bb-42d6-94f8-cd590c010ca9">
 </details>
@@ -890,22 +892,13 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Revue des options choisies</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/d61bf43a-97a8-4da5-a9dc-a2d81a7d388c">
 </details>
   </li>
 </ul>
 
-<ul>
-  <li>
-<details close>
-<summary><strong>**</strong></summary>
-<br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/327d4563-4674-4fc0-b793-e66aeafaf26c">
-</details>
-  </li>
-</ul>
 
 <ul>
   <li>
