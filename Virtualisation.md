@@ -509,9 +509,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Comme pour la création de la banque de données, la dernière étape consiste à vérifier l'ensemble de la configuration des étapes précédentes et cliquer sur "Terminer".</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Dernière étape de la création d'une machine virtuelle</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/181f82a1-0f3f-4f42-94a1-60d4e8f27930">
 </details>
@@ -521,9 +522,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>Pour commencer l'installation du système, il faut démarrer la machine virtuelle.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Démarrage de la machine virtuelle</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/407ab0ae-e0d8-4de5-8328-6c3898f15c82">
 </details>
@@ -531,9 +533,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Lors du démarrage de la machine virtuelle sans système installé, le fichier "iso" est lancé pour commencer l'installation du système (ici un système Windows Server. Il vous est demandé de choisir votre langue ainsi que votre fuseau horaire et votre clavier.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Première étape d'installation d'un système Windows Server</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/9e55ee11-69d0-47be-b296-0b33bbb1aecd">
 </details>
