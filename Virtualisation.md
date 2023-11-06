@@ -568,22 +568,12 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
-  <li>
-<details close>
-<summary><strong>**</strong></summary>
-<br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/fabcdef5-ba24-4990-8b42-a1c570800040">
-</details>
-  </li>
-</ul>
-
-<ul>
 <p>Accepter la license microsoft sans la lire bien sûr. Qui lit ça ?</p>
   <li>
 <details close>
 <summary><strong>License microsoft</strong></summary>
 <br>
-<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/38507e08-f242-4fc8-ba6e-15df910b8782">
+<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/fabcdef5-ba24-4990-8b42-a1c570800040">
 </details>
   </li>
 </ul>
@@ -593,6 +583,17 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
   <li>
 <details close>
 <summary><strong>Type d'installation</strong></summary>
+<br>
+<img src="https://github.com/TomJcb11/Admin-III/assets/71380301/38507e08-f242-4fc8-ba6e-15df910b8782">
+</details>
+  </li>
+</ul>
+
+<ul>
+<p>Ensuite, il faut choisir sur quel disque le système sera installé. Ici, il n'y a qu'un disque qui a été créé lors des étapes précédentes lors de la création de la machine virtuelle.</p>
+  <li>
+<details close>
+<summary><strong>Disque du système</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/0f29d33f-ad3d-46b5-a659-3ea4c384a554">
 </details>
