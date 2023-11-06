@@ -601,9 +601,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>L'installation du système commence à cette étape.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Installation du système</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/2280120f-6844-441c-ac74-9123928aa188">
 </details>
@@ -611,9 +612,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 </ul>
 
 <ul>
+<p>Quand le système est installé, vous pourrez enfin vous connecter.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Page de connexion Windows</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/9f5e0d6c-8f75-4706-83cb-8c6b4da8bfd7">
 </details>
@@ -623,9 +625,10 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 
 
 <ul>
+<p>La première chose à faire quand le système est lancé est d'installer les pilotes VMWares afin d'assurer une compatibilité et une prise en charge maximum du système d'exploitation client.</p>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Installation des pilotes VMWares</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/8b4bcab4-d44d-493d-8f2c-ca687c54823c">
 </details>
@@ -636,7 +639,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Installation des pilotes VMWares</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/ea3820bc-05ad-4c2c-916c-c9de8e77df16">
 </details>
@@ -647,7 +650,7 @@ Note : cet étape est à répéter en fonction du nombre de machines que vous av
 <ul>
   <li>
 <details close>
-<summary><strong>**</strong></summary>
+<summary><strong>Installation des pilotes VMWares</strong></summary>
 <br>
 <img src="https://github.com/TomJcb11/Admin-III/assets/71380301/e57eb131-e71c-4064-82d9-a48932377f6a">
 </details>
