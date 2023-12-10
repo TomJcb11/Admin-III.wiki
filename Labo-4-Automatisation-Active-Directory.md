@@ -107,7 +107,7 @@ Nous créons la GPO qu'on nomme HR_Policy
   </li>
  <li>
 <details close>
-<summary><strong>Association d'un nouveau disque U a notre GPO </strong></summary>
+<summary><strong>Association d'un nouveau disque U a notre dossier partagé </strong></summary>
 <br>
 <img src='https://github.com/TomJcb11/Admin-III/assets/114305455/d7f1451f-b54e-49f8-aa0c-7bf36154f18a'>
 
@@ -115,12 +115,56 @@ Nous créons la GPO qu'on nomme HR_Policy
 
 
 </details>
-Nous créons un nouveau disque qu'on nomme HR_Disk et que o
+Nous créons un nouveau disque qu'on nomme HR_Disk et qu'on associe a notre dossier partagé avec comme action sélectionné en mode "Update" 
   </li>
 
-
+ <li>
+<details close>
+<summary><strong>Association de notre groupe de sécurité HR a notre GPO HR_Policy</strong></summary>
+<br>
 
 <img src='https://github.com/TomJcb11/Admin-III/assets/114305455/de545636-6746-4510-a9d4-5995604ad640'>
 <img src='https://github.com/TomJcb11/Admin-III/assets/114305455/f2c744cd-7362-4713-ab70-1b960b555331'>
+</details>
+Nous associons notre groupe de sécurité HR a la GPO
+  </li>
+</ul>
+
+# Exécution automatique du script
+Maintenant que les membres de l’équipe HR sont capables d’accéder aux fichiers
+creation.csv et suppression.csv et d’en modifier le contenu, donc nous allons paramétrer notre Active Directory pour lancer les script de création et de suppression 
+
+<ul>
+ <li>
+<details close>
+<summary><strong>Création de notre tâche HR_Content_Task </strong></summary>
+<br>
+
+
+<img src="https://github.com/TomJcb11/Admin-III/assets/114305455/a0738db4-38fe-4549-9f0b-df19fb6e2d4f">
+
+</details>
+Nous créons la tache qui va nous permettre de lancer nos différents scripts
+  </li>
+ <li>
+<details close>
+<summary><strong>Ajout du trigger a notre tâche </strong></summary>
+<br>
+
+<img src="https://github.com/TomJcb11/Admin-III/assets/114305455/37ef775c-6d99-45fd-b6fb-2b5ec77e964c">
+
+</details>
+Nous ajoutons le trigger qui nous permets de relancer la tâche automatiquement toutes les heures sur base du contenu
+des fichiers présents dans le dossier partagé
+  </li>
+ <li>
+<details close>
+<summary><strong>Visualisation de notre tâche dans le Task Scheduler </strong></summary>
+<br>
+<img src="https://github.com/TomJcb11/Admin-III/assets/114305455/3fdffbd0-4d6b-409f-86df-ec88a5d87afc">
+
+</details>
+On voit bien que notre tâche a bien été créé et qu'elle est prête à être exécuter grâce au status "ready"
+  </li>
 </ul>
 
