@@ -1,4 +1,4 @@
-# File Sharing
+## File Sharing
 
 Après avoir créé l'active directory, nous passons maintenant a l'automatisation de celui-ci. Tout d'abord, nous allons nous occuper du **file sharing** pour ensuite se diriger vers les exécutions automatique des différents scripts. 
 
@@ -130,7 +130,7 @@ Nous associons notre groupe de sécurité HR a la GPO
   </li>
 </ul>
 
-# Exécution automatique du script
+## Exécution automatique du script
 Maintenant que les membres de l’équipe HR sont capables d’accéder aux fichiers
 creation.csv et suppression.csv et d’en modifier le contenu, donc nous allons paramétrer notre Active Directory pour lancer les script de création et de suppression 
 
