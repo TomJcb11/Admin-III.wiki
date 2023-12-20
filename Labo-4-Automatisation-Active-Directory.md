@@ -90,7 +90,24 @@ Passons maintenant a la création de deux fichiers csv : création.csv et suppre
 <img src="https://github.com/TomJcb11/Admin-III/assets/114305455/60a12516-3351-43e4-b4cc-1e39ec59cc8b">
 
 </details>
-Nous créons deux fichiers respectivement nommés création.csv et suppression.csv que nous plaçons ensuite dans le dossier partagé
+
+  </li>
+ <li>
+<details close>
+<summary><strong>Visualisation du format des fichiers csv</strong></summary>
+<br>
+
+
+Si vous souhaitez inclure le contenu du fichier CSV dans un document Markdown, vous pouvez le faire en utilisant une syntaxe de bloc de code. Voici comment vous pouvez le faire :
+
+```csv
+Nom,Prénom,Email,Téléphone,Date de naissance,Adresse,Ville,Code postal,Pays
+Dupont,Jean,j.dupont@email.com,123456789,01/01/1980,123 Rue de la Liberté,Paris,75001,France
+Martin,Marie,m.martin@email.com,987654321,15/05/1995,456 Avenue des Roses,Lyon,69000,France
+Smith,John,j.smith@email.com,5551234567,10/12/1988,789 Main Street,New York,10001,USA
+```
+</details>
+On peut voir le format des deux fichiers csv qui nous permet soit de créer ou alors supprimer
   </li>
 
 </ul>
